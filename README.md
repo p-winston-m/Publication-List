@@ -1,6 +1,4 @@
-# Publication-List
-Repository to serve as public record of publication list
-
+# Current Publication List
 *UNDER REVIEW* Integrated Multi-Omics Analysis Provides Insights into the Rhizosphere Microbial Dynamics in Soybean – Fusarium virguliforme Interaction
 
 Tamrakar, K., Miller, P.W., Dolan, M.C. et al. Assessment of rhizosphere microbial activity using optimized RNA extraction coupled with universal ribosomal RNA depletion techniques. BMC Methods 2, 7 (2025). https://doi.org/10.1186/s44330-025-00027-6
